@@ -1,0 +1,6 @@
+Portfolio : Maintenance intelligente et maintenance 4.0
+
+Contenu : index.html (fichier unique et autonome, aucun autre fichier requis).
+
+Utilisation locale : double-cliquer sur index.html (Chrome, Edge ou Firefox).
+Publication GitHub Pages : déposer index.html à la racine du depot, puis activer Pages.
